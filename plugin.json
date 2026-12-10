@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "referral-code-mcp",
+  "version": "1.0.0",
+  "description": "Find a working referral code, invite code or promo code before a sign-up. The agent looks the service up on Best Referral Code, a directory of codes tested by hand, reads the bonus and the sign-up steps, compares offers and can send in a person's own code for review. No key and nothing to install. Bundles the MCP server and two agent skills.",
+  "author": {
+    "name": "Best Referral Code",
+    "url": "https://bestreferralcode.app"
+  },
+  "homepage": "https://bestreferralcode.app",
+  "repository": "https://github.com/bestreferralcode-app/referral-code-mcp",
+  "license": "MIT",
+  "keywords": [
+    "referral-code",
+    "invite-code",
+    "promo-code",
+    "sign-up-bonus",
+    "coupons",
+    "crypto-exchange",
+    "cashback",
+    "mcp",
+    "mcp-server",
+    "agent-skills"
+  ]
+}
