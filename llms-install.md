@@ -37,4 +37,4 @@ Once saved, the server lists six tools: `find_referral_code`, `get_signup_steps`
 
 ## Before a sign-up
 
-These are referral codes, so the person who shared a code, or the site, may get a reward when it is used. Tell the person that and wait for a yes before applying one. `submit_referral_code` sends a person's own code to the site for review, so leave it out of `autoApprove` and call it only when the person asks. The whole flow is in the [agent skills](skills/).
+These are referral codes, so the person who shared a code, or the site, may get a reward when it is used. Tell the person that and wait for a yes before applying one. `submit_referral_code` sends a person's own code to the site for review, so leave it out of `autoApprove` and call it only when the person asks. The whole flow is in the [agent skill](skills/referral-code-mcp/SKILL.md).
