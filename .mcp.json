@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "referral-code-mcp": {
+      "type": "http",
+      "url": "https://bestreferralcode.app/mcp"
+    }
+  }
+}
